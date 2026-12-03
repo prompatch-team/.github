@@ -1,6 +1,6 @@
 # 함께 개발하는 법
 
-[prompatch-check의 CLAUDE.md](https://github.com/prompatch-team/prompatch-check/blob/main/CLAUDE.md)에 있는 규칙을 사람이 읽기 좋게 옮긴 것이에요. 둘이 다르면 CLAUDE.md가 맞아요.
+[prompatch-check의 CLAUDE.md](https://github.com/prompatch-team/prompatch-check/blob/main/CLAUDE.md)에 있는 규칙을 사람이 읽기 좋게 옮긴 것이에요.
 
 ## 영역
 
