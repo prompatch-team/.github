@@ -7,7 +7,6 @@
 ## 저장소
 
 - [prompatch-check](https://github.com/prompatch-team/prompatch-check): 제품. 코드, 테스트, 문서, 이슈가 있어요.
-- [prompatch-common](https://github.com/prompatch-team/prompatch-common): 예전에 제품 이슈를 두던 곳. 닫힌 이슈 기록만 남아 있어요.
 
 ## 먼저 볼 문서
 
