@@ -12,6 +12,6 @@ Closes #
 
 ## 확인
 - [ ] 내 영역 폴더만 고쳤다 (연결 형식을 바꿨다면 owner다)
-- [ ] 내보내는 JSON을 `python contracts/validate.py`로 확인했다
+- [ ] 내보내는 JSON을 `python packages/contracts/validate.py`로 확인했다
 - [ ] 실제 가이드·글 문장, 가게·상품·플랫폼 이름, 멘토 이름, 비용 숫자, 키가 없다
 - [ ] 토큰, 개인 정보가 없다
